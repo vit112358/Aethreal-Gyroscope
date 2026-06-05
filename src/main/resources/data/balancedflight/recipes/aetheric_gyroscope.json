@@ -1,0 +1,23 @@
+{
+  "type": "create:mechanical_crafting",
+  "pattern": [
+    "DRDRD",
+    "RDEDR",
+    "DGNBD",
+    "RDLDR",
+    "DRDRD"
+  ],
+  "key": {
+    "D": { "item": "minecraft:diamond" },
+    "R": { "item": "create:brass_ingot" },
+    "E": { "item": "minecraft:elytra" },
+    "G": { "item": "minecraft:ghast_tear" },
+    "N": { "item": "minecraft:netherite_ingot" },
+    "B": { "item": "minecraft:beacon" },
+    "L": { "item": "minecraft:blaze_rod" }
+  },
+  "result": {
+    "item": "balancedflight:aetheric_gyroscope",
+    "count": 1
+  }
+}

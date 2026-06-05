@@ -1,0 +1,47 @@
+plugins {
+    id 'eclipse'
+    id 'idea'
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+}
+
+version = '1.0.0'
+group            = 'dev.VFF.balancedflight'
+archivesBaseName = 'balancedflight'
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    copyIdeResources = true
+
+    runs {
+        client {
+            workingDirectory project.file('run')
+            property 'forge.logging.markers', 'REGISTRIES'
+            property 'forge.logging.console.level', 'debug'
+            mods { balancedflight { source sourceSets.main } }
+        }
+        server {
+            workingDirectory project.file('run')
+            property 'forge.logging.console.level', 'debug'
+            mods { balancedflight { source sourceSets.main } }
+        }
+    }
+}
+
+repositories {
+    maven {
+        url "https://cursemaven.com"
+        content { includeGroup "curse.maven" }
+    }
+    maven { url "https://maven.tterrag.com/" }
+    maven { url "https://maven.blamejared.com" }
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.2.21'
+    implementation fg.deobf("curse.maven:create-328085:4835191")
+
+    compileOnly fg.deobf("mezz.jei:jei-1.20.1-forge:15.20.0.112")
+    runtimeOnly fg.deobf("mezz.jei:jei-1.20.1-forge:15.20.0.112")
+}

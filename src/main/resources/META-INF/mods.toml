@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="balancedflight"
+version="${file.jarVersion}"
+displayName="Balanced Flight Reimagined"
+description="The Aetheric Gyroscope connects to Create's kinetic network and grants creative flight to nearby players, scaling with RPM."
+
+[[dependencies.balancedflight]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.balancedflight]]
+modId="create"
+mandatory=true
+versionRange="[0.5.1,)"
+ordering="AFTER"
+side="BOTH"

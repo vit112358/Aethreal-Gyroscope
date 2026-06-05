@@ -1,0 +1,145 @@
+{
+  "render_type": "minecraft:translucent",
+  "ambientocclusion": false,
+  "gui_light": "front",
+  "textures": {
+    "base":     "balancedflight:block/gyro_base",
+    "glass":    "balancedflight:block/gyro_glass",
+    "glow":     "balancedflight:block/gyro_glow",
+    "particle": "balancedflight:block/gyro_base"
+  },
+  "display": {
+    "gui": {
+      "rotation": [25, 225, 0],
+      "translation": [0, 0, 0],
+      "scale": [0.55, 0.55, 0.55]
+    },
+    "ground": {
+      "translation": [0, 2, 0],
+      "scale": [0.2, 0.2, 0.2]
+    },
+    "fixed": {
+      "scale": [0.45, 0.45, 0.45]
+    },
+    "thirdperson_righthand": {
+      "rotation": [75, 45, 0],
+      "translation": [0, 1, 0],
+      "scale": [0.3, 0.3, 0.3]
+    },
+    "firstperson_righthand": {
+      "rotation": [0, 45, 0],
+      "translation": [0, -1, 0],
+      "scale": [0.35, 0.35, 0.35]
+    },
+    "firstperson_lefthand": {
+      "rotation": [0, 255, 0],
+      "translation": [0, -1, 0],
+      "scale": [0.35, 0.35, 0.35]
+    }
+  },
+  "elements": [
+    {
+      "comment": "Socket do shaft (protrui abaixo da base para encaixar no motor)",
+      "from": [6, -2, 6], "to": [10, 0, 10],
+      "faces": {
+        "down":  {"uv": [6,6,10,10], "texture": "#base"},
+        "north": {"uv": [6,12,10,14], "texture": "#base"},
+        "south": {"uv": [6,12,10,14], "texture": "#base"},
+        "west":  {"uv": [6,12,10,14], "texture": "#base"},
+        "east":  {"uv": [6,12,10,14], "texture": "#base"}
+      }
+    },
+    {
+      "comment": "Base inferior full-width (netherita + borda dourada)",
+      "from": [0, 0, 0], "to": [16, 3, 16],
+      "faces": {
+        "down":  {"uv": [0,0,16,16], "texture": "#base"},
+        "up":    {"uv": [0,0,16,16], "texture": "#base"},
+        "north": {"uv": [0,13,16,16], "texture": "#base"},
+        "south": {"uv": [0,13,16,16], "texture": "#base"},
+        "west":  {"uv": [0,13,16,16], "texture": "#base"},
+        "east":  {"uv": [0,13,16,16], "texture": "#base"}
+      }
+    },
+    {
+      "comment": "Degrau superior base (ligeiramente menor)",
+      "from": [1, 3, 1], "to": [15, 5, 15],
+      "faces": {
+        "up":    {"uv": [1,1,15,15], "texture": "#base"},
+        "north": {"uv": [1,11,15,13], "texture": "#base"},
+        "south": {"uv": [1,11,15,13], "texture": "#base"},
+        "west":  {"uv": [1,11,15,13], "texture": "#base"},
+        "east":  {"uv": [1,11,15,13], "texture": "#base"}
+      }
+    },
+    {
+      "comment": "Parede de vidro Norte",
+      "from": [0, 5, 0], "to": [16, 16, 1],
+      "faces": {
+        "north": {"uv": [0,0,16,11], "texture": "#glass"},
+        "south": {"uv": [0,0,16,11], "texture": "#glass"},
+        "up":    {"uv": [0,0,16,1],  "texture": "#glass"},
+        "west":  {"uv": [0,0,1,11],  "texture": "#glass"},
+        "east":  {"uv": [0,0,1,11],  "texture": "#glass"}
+      }
+    },
+    {
+      "comment": "Parede de vidro Sul",
+      "from": [0, 5, 15], "to": [16, 16, 16],
+      "faces": {
+        "north": {"uv": [0,0,16,11], "texture": "#glass"},
+        "south": {"uv": [0,0,16,11], "texture": "#glass"},
+        "up":    {"uv": [0,15,16,16], "texture": "#glass"},
+        "west":  {"uv": [15,0,16,11], "texture": "#glass"},
+        "east":  {"uv": [15,0,16,11], "texture": "#glass"}
+      }
+    },
+    {
+      "comment": "Parede de vidro Oeste",
+      "from": [0, 5, 1], "to": [1, 16, 15],
+      "faces": {
+        "west":  {"uv": [1,0,15,11], "texture": "#glass"},
+        "east":  {"uv": [1,0,15,11], "texture": "#glass"},
+        "up":    {"uv": [0,1,1,15],  "texture": "#glass"},
+        "north": {"uv": [0,0,1,11],  "texture": "#glass"},
+        "south": {"uv": [0,0,1,11],  "texture": "#glass"}
+      }
+    },
+    {
+      "comment": "Parede de vidro Leste",
+      "from": [15, 5, 1], "to": [16, 16, 15],
+      "faces": {
+        "west":  {"uv": [1,0,15,11], "texture": "#glass"},
+        "east":  {"uv": [1,0,15,11], "texture": "#glass"},
+        "up":    {"uv": [15,1,16,15], "texture": "#glass"},
+        "north": {"uv": [15,0,16,11], "texture": "#glass"},
+        "south": {"uv": [15,0,16,11], "texture": "#glass"}
+      }
+    },
+    {
+      "comment": "Tampa de vidro (topo)",
+      "from": [0, 15, 0], "to": [16, 16, 16],
+      "faces": {
+        "up":    {"uv": [0,0,16,16], "texture": "#glass"},
+        "down":  {"uv": [0,0,16,16], "texture": "#glass"},
+        "north": {"uv": [0,15,16,16], "texture": "#glass"},
+        "south": {"uv": [0,15,16,16], "texture": "#glass"},
+        "west":  {"uv": [0,15,1,16],  "texture": "#glass"},
+        "east":  {"uv": [15,15,16,16], "texture": "#glass"}
+      }
+    },
+    {
+      "comment": "Núcleo central brilhante (ciano animado)",
+      "shade": false,
+      "from": [5, 5, 5], "to": [11, 14, 11],
+      "faces": {
+        "north": {"uv": [0,0,16,16], "texture": "#glow"},
+        "south": {"uv": [0,0,16,16], "texture": "#glow"},
+        "east":  {"uv": [0,0,16,16], "texture": "#glow"},
+        "west":  {"uv": [0,0,16,16], "texture": "#glow"},
+        "up":    {"uv": [0,0,16,16], "texture": "#glow"},
+        "down":  {"uv": [0,0,16,16], "texture": "#glow"}
+      }
+    }
+  ]
+}
