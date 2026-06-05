@@ -1,4 +1,5 @@
 {
   "block.balancedflight.aetheric_gyroscope": "Aetheric Gyroscope",
-  "itemGroup.balancedflight": "Balanced Flight"
+  "itemGroup.balancedflight": "Balanced Flight",
+  "balancedflight.goggle.radius": "Flight radius: %d blocks"
 }

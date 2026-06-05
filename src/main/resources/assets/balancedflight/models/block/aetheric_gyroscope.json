@@ -5,7 +5,6 @@
   "textures": {
     "base":     "balancedflight:block/gyro_base",
     "glass":    "balancedflight:block/gyro_glass",
-    "glow":     "balancedflight:block/gyro_glow",
     "particle": "balancedflight:block/gyro_base"
   },
   "display": {
@@ -39,7 +38,7 @@
   },
   "elements": [
     {
-      "comment": "Socket do shaft (protrui abaixo da base para encaixar no motor)",
+      "comment": "Socket do shaft",
       "from": [6, -2, 6], "to": [10, 0, 10],
       "faces": {
         "down":  {"uv": [6,6,10,10], "texture": "#base"},
@@ -50,7 +49,7 @@
       }
     },
     {
-      "comment": "Base inferior full-width (netherita + borda dourada)",
+      "comment": "Base inferior full-width",
       "from": [0, 0, 0], "to": [16, 3, 16],
       "faces": {
         "down":  {"uv": [0,0,16,16], "texture": "#base"},
@@ -62,7 +61,7 @@
       }
     },
     {
-      "comment": "Degrau superior base (ligeiramente menor)",
+      "comment": "Degrau superior base",
       "from": [1, 3, 1], "to": [15, 5, 15],
       "faces": {
         "up":    {"uv": [1,1,15,15], "texture": "#base"},
@@ -126,19 +125,6 @@
         "south": {"uv": [0,15,16,16], "texture": "#glass"},
         "west":  {"uv": [0,15,1,16],  "texture": "#glass"},
         "east":  {"uv": [15,15,16,16], "texture": "#glass"}
-      }
-    },
-    {
-      "comment": "Núcleo central brilhante (ciano animado)",
-      "shade": false,
-      "from": [5, 5, 5], "to": [11, 14, 11],
-      "faces": {
-        "north": {"uv": [0,0,16,16], "texture": "#glow"},
-        "south": {"uv": [0,0,16,16], "texture": "#glow"},
-        "east":  {"uv": [0,0,16,16], "texture": "#glow"},
-        "west":  {"uv": [0,0,16,16], "texture": "#glow"},
-        "up":    {"uv": [0,0,16,16], "texture": "#glow"},
-        "down":  {"uv": [0,0,16,16], "texture": "#glow"}
       }
     }
   ]
